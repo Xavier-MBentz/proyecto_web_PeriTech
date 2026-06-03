@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Periféricos y Componentes</title>
+  <!-- ICONOS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./Estylos_css/contacto.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="logo-container">
+      <h1 class="logo">PeriTech</h1>
+      <p class="tagline">Calidad y tecnología a tu alcance</p>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="productos.html">Productos</a>
+      <a href="portafolio.html">Portafolio</a>
+      <a href="contacto.html" class="active">Contacto</a>
+    </nav>
+
+    <div class="menu-toggle" id="menuToggle">
+      ☰
+    </div>
+  </header>
+
+  <main>
+    <section class="contacto-section">
+      <h2>Contacto</h2>
+      <p class="subtitulo">¿Tienes alguna duda o consulta? Escríbenos y te responderemos a la brevedad.</p>
+
+      <div class="contacto-container">
+        <div class="formulario-container">
+          <h3>Envíanos un mensaje</h3>
+          <form action="#" method="POST" class="formulario-contacto">
+            <div class="campo">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+            </div>
+
+            <div class="campo">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" required placeholder="tucorreo@ejemplo.com">
+            </div>
+
+            <div class="campo">
+              <label for="telefono">Teléfono (opcional)</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="0000-0000">
+            </div>
+
+            <div class="campo">
+              <label for="asunto">Asunto</label>
+              <select id="asunto" name="asunto" required>
+                <option value="">Selecciona un asunto</option>
+                <option value="consulta">Consulta sobre productos</option>
+                <option value="pedido">Información de pedido</option>
+                <option value="garantia">Garantía y devoluciones</option>
+                <option value="soporte">Soporte técnico</option>
+                <option value="otros">Otros</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="5" required
+                placeholder="Escribe tu mensaje aquí..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar mensaje</button>
+          </form>
+        </div>
+
+        <!-- Información de contacto y medios -->
+        <div class="info-container">
+          <div class="info-card">
+            <h3>Información de contacto</h3>
+
+            <div class="info-item">
+              <span class="icono">📍</span>
+              <div>
+                <strong>Dirección</strong>
+                <p>Av. Principal #123, Ciudad</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="icono">📞</span>
+              <div>
+                <strong>Teléfono</strong>
+                <p>+503 8765 4321</p>
+                <p>+504 1234 5678</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="icono">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <p>ventas@perifericos.com</p>
+                <p>soporte@perifericos.com</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="icono">⏰</span>
+              <div>
+                <strong>Horario de atención</strong>
+                <p>Lunes a Viernes: 9:00 - 18:00</p>
+                <p>Sábados: 10:00 - 14:00</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="redes-card">
+            <h3>Síguenos en redes</h3>
+            <div class="redes-sociales">
+              <a href="#" class="red-social">📘 Facebook</a>
+              <a href="#" class="red-social">📸 Instagram</a>
+              <a href="#" class="red-social">🐦 Twitter</a>
+              <a href="#" class="red-social">💬 WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Columna 1 -->
+      <div class="footer-col">
+        <h3>PeriTech</h3>
+        <p>
+          Transformamos tu espacio de trabajo y juego con la mejor tecnología del mercado.
+        </p>
+
+        <div class="socials">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-tiktok"></i>
+          <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+
+      <!-- Columna 2 -->
+      <div class="footer-col">
+        <h3>Navegación</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="portafolio.html">Portafolio</a></li>
+
+        </ul>
+      </div>
+
+      <!-- Columna 3 -->
+      <div class="footer-col">
+        <h3>Encuéntranos</h3>
+
+        <p><i class="fas fa-map-marker-alt"></i> Av. Tech Central 1024, Edificio #10</p><br <p><i
+          class="fas fa-phone"></i> +503 7923-4567</p><br>
+
+        <p><i class="fas fa-envelope"></i> soporte@pcEmpresa.com</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 PeriTech. Todos los derechos reservados.</p>
+
+    </div>
+  </footer>
+
+
+  <script src="./JavaScript/contactos.js"></script>
+
+</body>
+
+</html>

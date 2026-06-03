@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | PeriTech</title>
+    <link rel="stylesheet" href="Estylos_css/portafolio.css">
+    <!-- ICONOS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo-container">
+            <h1 class="logo">PeriTech</h1>
+            <p class="tagline">Calidad y tecnología a tu alcance</p>
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="productos.html">Productos</a>
+            <a href="portafolio.html" class="active">Portafolio</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="menu-toggle" id="menuToggle">
+            ☰
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="overlay">
+            <h1>Portafolio</h1>
+            <p>Poder, estética y rendimiento sin compromiso.</p>
+        </div>
+    </section>
+
+
+
+
+    <section class="setup-destacado">
+        <div class="header_title_setup">
+            <span>🔥</span> Setup Destacado
+        </div>
+
+        <div class="banner-container">
+            <div class="specs-card">
+                <h2 class="title_setup">The Dragon's Breath</h2>
+                <p class="description_setup">Ideal para streaming 4K y gaming competitivo.</p>
+
+                <ul class="specs-list">
+                    <li><i class="icon">🔲</i> Intel i9 + RTX 4080</li>
+                    <li><i class="icon">💾</i> 32GB DDR5 RAM</li>
+                    <li><i class="icon">🌀</i> ARGB Liquid Cooling</li>
+                </ul>
+
+                <a href="#" class="btn-setup" onclick="abrirModal(event)">Ver Detalles</a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="productos-destacados">
+        <h2>🎮 Productos Destacados</h2>
+
+        <div class="contenedor-cards">
+
+            <!-- CARD 1 -->
+            <div class="card-producto">
+                <img src="Imagenes/img_portafolio/rgb.jpg" alt="setup gamer">
+
+                <div class="info">
+                    <h3>Ultimate RGB Beast</h3>
+                    <p>RTX 4090 + Ryzen 9. Ensamble de refrigeración líquida personalizada.</p>
+                    <span class="tag gaming">Gaming</span>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="card-producto">
+                <img src="Imagenes/img_portafolio/studio.png" alt="workstation">
+
+                <div class="info">
+                    <h3>Pro Studio Workstation</h3>
+                    <p>Optimizado para renderizado 3D y edición de video 8K.</p>
+                    <span class="tag productividad">Productividad</span>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="card-producto">
+                <img src="Imagenes/img_portafolio/minimalist.jpg" alt="minimalista">
+
+                <div class="info">
+                    <h3>Minimalist White Edition</h3>
+                    <p>Periféricos inalámbricos y gestión de cables invisible.</p>
+                    <span class="tag minimalista">Minimalista</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <section class="galeria">
+        <h2>Hardware en Detalle</h2>
+        <p class="subtitulo">Explora los componentes y periféricos de última generación.</p>
+
+        <div class="grid-galeria">
+
+            <div class="item">
+                <img src="Imagenes/img_portafolio/teclado.jpg" alt="Teclado">
+                <div class="overlay_galeria">
+                    <h3>Teclado Mecánico</h3>
+                    <p>Switches personalizados y RGB dinámico.</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="Imagenes/img_portafolio/rtx.jpg" alt="GPU">
+                <div class="overlay_galeria">
+                    <h3>RTX Series</h3>
+                    <p>Potencia extrema para gaming y renderizado.</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="Imagenes/img_portafolio/curved.jpg" alt="Monitor">
+                <div class="overlay_galeria">
+                    <h3>Curved 144Hz</h3>
+                    <p>Resolución 4K para máxima inmersión.</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="Imagenes/img_portafolio/setup.jpg" alt="Setup RGB">
+                <div class="overlay_galeria">
+                    <h3>Setup RGB</h3>
+                    <p>Iluminación avanzada y alto rendimiento.</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="Imagenes/img_portafolio/mouse.jpg">
+                <div class="overlay_galeria">
+                    <h3>Mouse Pro</h3>
+                    <p>Precisión milimétrica para esports.</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="Imagenes/img_portafolio/room.jpg" alt="Gaming Room">
+                <div class="overlay_galeria">
+                    <h3>Gaming Room</h3>
+                    <p>Experiencia inmersiva completa.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <section class="testimonios">
+        <h2>Lo que dicen nuestros clientes</h2>
+        <p class="subtitulo">Expertos y entusiastas que confiaron en nosotros.</p>
+
+        <div class="contenedor-testimonios">
+
+            <div class="card">
+                <div class="user">
+                    <img src="https://i.pravatar.cc/150?u=carlos" alt="Carlos Rivera">
+                    <div>
+                        <h4>Carlos Rivera</h4>
+                        <span>Pro Streamer</span>
+                    </div>
+                </div>
+                <p>"El ensamble que hicieron para mi canal es una bestia..."</p>
+                <div class="stars">★★★★★</div>
+            </div>
+
+            <div class="card">
+                <div class="user">
+                    <img src="https://i.pravatar.cc/150?u=elena" alt="Elena Gómez">
+                    <div>
+                        <h4>Elena Gómez</h4>
+                        <span>Arquitecta 3D</span>
+                    </div>
+                </div>
+                <p>"Necesitaba una workstation para renderizado pesado..."</p>
+                <div class="stars">★★★★★</div>
+            </div>
+
+            <div class="card">
+                <div class="user">
+                    <img src="https://i.pravatar.cc/150?u=marcos" alt="Marcos S.">
+                    <div>
+                        <h4>Marcos S.</h4>
+                        <span>Hardware Enthusiast</span>
+                    </div>
+                </div>
+                <p>"Increíble stock de periféricos..."</p>
+                <div class="stars">★★★★★</div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="cta">
+        <h2>¿Quieres un ensamble así?</h2>
+        <p>Contáctanos y personalizamos tu PC de ensueño.</p>
+        <a href="contacto.html"><button>Cotizar ahora</button></a>
+    </section>
+
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Columna 1 -->
+            <div class="footer-col">
+                <h3>PeriTech</h3>
+                <p>
+                    Transformamos tu espacio de trabajo y juego con la mejor tecnología del mercado.
+                </p>
+
+                <div class="socials">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-tiktok"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+
+            <!-- Columna 2 -->
+            <div class="footer-col">
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 3 -->
+            <div class="footer-col">
+                <h3>Encuéntranos</h3>
+
+                <p><i class="fas fa-map-marker-alt"></i> Av. Tech Central 1024, Edificio #10</p><br>
+
+                <p><i class="fas fa-phone"></i> +503 7923-4567</p><br>
+
+                <p><i class="fas fa-envelope"></i> soporte@pcEmpresa.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 PeriTech. Todos los derechos reservados.</p>
+            
+        </div>
+    </footer>
+
+
+
+
+
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+
+            <span class="cerrar" onclick="cerrarModal()">&times;</span>
+
+
+            <!-- Título -->
+            <h2>Setup Gamer Pro X</h2>
+
+            <!-- Descripción -->
+            <p class="descripcion">
+                Este setup está diseñado para gamers exigentes y creadores de contenido.
+                Ofrece rendimiento extremo, estética RGB y máxima fluidez en juegos AAA.
+            </p>
+
+            <!-- Especificaciones -->
+            <div class="specs">
+                <h3>Especificaciones:</h3>
+                <ul>
+                    <li>⚡ Procesador: Ryzen 7 5800X</li>
+                    <li>🚀 RAM: 32GB DDR4</li>
+                    <li>🎮 GPU: RTX 4070</li>
+                    <li>💾 SSD: 1TB NVMe</li>
+                </ul>
+            </div>
+
+            <!-- Beneficios -->
+            <div class="beneficios">
+                <h3>¿Por qué elegirlo?</h3>
+                <ul>
+                    <li>✔ Alto rendimiento en juegos</li>
+                    <li>✔ Ideal para streaming</li>
+                    <li>✔ Diseño gamer con RGB</li>
+                </ul>
+            </div>
+
+            <!-- Botón -->
+            <a href="contacto.html" class="btn-comprar">Cotizar ahora</a>
+
+        </div>
+    </div>
+
+
+    <!-- JS MENU -->
+    <script src="./JavaScript/portafolio.js"></script>
+</body>
+
+</html>

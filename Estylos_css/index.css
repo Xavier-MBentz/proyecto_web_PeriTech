@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+body{
+    background:#050505;
+}
+ 
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background: #f2f2f2;
+    border-bottom: 1px solid #ddd;
+    position: relative;
+    z-index: 100;
+
+}
+
+/* LOGO */
+.logo-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    color: #7b2cff;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.tagline {
+    font-size: 0.8rem;
+    color: #555;
+}
+
+/* LINKS */
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #111;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-links {
+    transition: all 0.3s ease;
+}
+
+/* HOVER */
+.nav-links a:hover {
+    color: #7b2cff;
+}
+
+/* ACTIVO (PORTAFOLIO) */
+.nav-links .active {
+    color: #7b2cff;
+    font-weight: bold;
+}
+
+/* MENU MOBILE */
+.menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: #fff;
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        text-align: center;
+        border-top: 1px solid #ddd;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .nav-links a {
+        padding: 15px;
+        border-bottom: 1px solid #eee;
+    }
+}
+
+
+
+
+
+
+
+/* ===== TITULO ===== */
+
+.title1{
+   text-align:center;
+   margin-bottom:30px;
+   height: 90vh;
+   background: url("../Imagenes/img_index/imagenPrincipal.png") center/cover no-repeat;
+   position: relative;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   z-index: 1;
+}
+
+.title1 h2{
+    color: white;
+    font-size: 3rem;
+
+
+}
+
+.titulo{
+    text-align:center;
+    margin-top:70px;
+    margin-bottom:50px;
+}
+
+.titulo h2{
+    font-size:2.5rem;
+    color:white;
+}
+
+/* ===== PRODUCTOS ===== */
+.contenedor-productos{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:30px;
+    padding-bottom:60px;
+}
+
+.card{
+    background:#161616;
+    border:2px solid #3d116d;
+    border-radius:18px;
+    padding:20px;
+    text-align:center;
+    transition:0.4s;
+    box-shadow:0 0 15px rgba(125,44,255,0.15);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(125,44,255,0.4);
+}
+
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:12px;
+    background:white;
+}
+
+.card h3{
+    margin-top:20px;
+    color:#a855ff;
+    font-size:1.6rem;
+}
+
+.precio{
+    display:inline-block;
+    margin-top:18px;
+    background:#a855ff;
+    color:white;
+    padding:12px 28px;
+    border-radius:8px;
+    font-weight:bold;
+    border:2px solid #c58cff;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.precio:hover{
+    background:#7d2cff;
+    transform:scale(1.05);
+}
+
+
+
+
+
+
+
+.footer {
+  background: #121212;
+  color: #cbd5f5;
+  padding: 50px 20px 20px;
+}
+
+/* CONTENEDOR */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap; /* 🔥 clave */
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* COLUMNAS */
+.footer-col {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-col h3 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+/* LINKS */
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: #94a3b8;
+  transition: 0.3s;
+}
+
+
+/* ICONOS */
+.socials {
+  margin-top: 15px;
+}
+
+
+.footer-col ul li a:hover {
+  color: #8A2BE2;
+  text-shadow: 0 0 8px #8A2BE2;
+}
+.socials i {
+  margin-right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.socials i:hover {
+  color: #8A2BE2;
+}
+
+/* FOOTER BOTTOM */
+.footer-bottom {
+  border-top: 1px solid #334155;
+  margin-top: 30px;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.paypal {
+  color: #38bdf8;
+  font-weight: bold;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
